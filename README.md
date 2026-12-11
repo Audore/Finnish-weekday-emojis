@@ -12,6 +12,13 @@ Suomenkieliset viikonpäiväemojit eri värein
 - 128 × 128 pixels
 - Transparent corners
 
+## Typography
+
+The emojis use [Nunito Black](https://fonts.google.com/specimen/Nunito),
+licensed under the SIL Open Font License 1.1.
+
+The emoji images themselves are released under CC0 1.0 Universal.
+
 ## How to use in Slack
 
 1. Download the emojis.
